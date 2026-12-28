@@ -7,7 +7,7 @@ Vue 3, React Native / Expo, Node, Supabase / PostgreSQL, Cloudflare Workers, Ast
 - myOBD — diagnostic OBD-II sur Bluetooth ELM327 (React Native / Expo)
 - [myMeteo](https://play.google.com/store/apps/details?id=com.eusel.myMeteo) — application météo, sur Play Store
 - dotfiles — ma configuration Claude Code : compétences, hooks, chaîne de travail
-- [Aroli](https://github.com/CharnaceRegis/Aroli) - Boite à histoires
+- [Aroli](https://github.com/CharnaceRegis/Aroli) — boîte à histoires pour enfant sur un vieux téléphone Android (Kotlin, Compose)
 - [Tile Launcher](https://github.com/CharnaceRegis/tile-launcher) — écran d’accueil Android inspiré de Windows Phone (Kotlin, Compose)
 
 La plupart de mes dépôts sont privés (code client ou produits en cours).
