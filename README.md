@@ -1,3 +1,5 @@
+![Portrait en pixel art de Régis Charnacé, avec le texte « Code · Create · Explore »](assets/banner.webp)
+
 Développeur fullstack TypeScript, indépendant.
 
 [LinkedIn](https://www.linkedin.com/in/r%C3%A9gis-charnac%C3%A9-42775198/)
